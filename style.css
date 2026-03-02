@@ -148,6 +148,67 @@ h1 {
     text-overflow: ellipsis;
 }
 
+/* === QR Code === */
+.qr-section {
+    padding: 0 32px 32px;
+    text-align: center;
+}
+
+.qr-label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #8a9a8c;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 16px;
+}
+
+.qr-code {
+    display: inline-flex;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #d4ddd6;
+    border-radius: 12px;
+}
+
+.qr-code img {
+    display: block;
+    width: 160px;
+    height: 160px;
+}
+
+/* === Download Button === */
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 8px;
+    margin-bottom: 16px;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #5a7d65, #3d5c45);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+    box-shadow: 0 2px 8px rgba(61, 92, 69, 0.25);
+}
+
+.download-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(61, 92, 69, 0.35);
+}
+
+.download-btn:active {
+    transform: translateY(0);
+}
+
+.download-btn i {
+    font-size: 1rem;
+}
+
 /* === Footer === */
 .page-footer {
     margin-top: 24px;
@@ -209,6 +270,20 @@ h1 {
     .contact-link {
         padding: 12px 12px;
         font-size: 0.88rem;
+    }
+
+    .qr-section {
+        padding: 0 20px 24px;
+    }
+
+    .qr-code img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .download-btn {
+        font-size: 0.85rem;
+        padding: 11px 24px;
     }
 }
 
